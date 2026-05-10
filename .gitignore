@@ -1,0 +1,11 @@
+# Backend
+interview-backend/Backend Nodejs/node_modules/
+interview-backend/Backend Nodejs/.env
+ 
+# Android
+AI-Powered_Interview_App/AI-Powered_Interview_App/.gradle/
+AI-Powered_Interview_App/AI-Powered_Interview_App/app/build/
+AI-Powered_Interview_App/AI-Powered_Interview_App/.kotlin/errors/
+*.apk
+*.aab
+local.properties
